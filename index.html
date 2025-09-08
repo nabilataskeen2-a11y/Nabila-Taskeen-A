@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A. Nabila Taskeen | Portfolio</title>
+  <style>
+    /* General Styling */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+      background: linear-gradient(to right, #FFDAB9, #87CEEB); /* Peach + Sky Blue */
+      color: black;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 15px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      color: white;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      font-size: 22px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin-left: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: yellow;
+      border-bottom: 2px solid yellow;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to right, #FFDAB9, #b3e0ff);
+      border-radius: 10px;
+    }
+
+    .hero img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+    .hero h2 span {
+      color: darkblue;
+      font-weight: bold;
+      font-size: 28px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: yellow;
+      color: black;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: orange;
+    }
+
+    /* Section Styling */
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    #skills ul, #hobbies ul, #certificates ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    #skills li, #hobbies li, #certificates li {
+      background: rgba(255, 255, 255, 0.7);
+      margin: 10px auto;
+      padding: 10px;
+      width: 250px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: transform 0.3s;
+    }
+
+    #skills li:hover, #hobbies li:hover, #certificates li:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.9);
+    }
+
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    form input, form textarea, form button {
+      margin: 8px 0;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    form button {
+      background: darkblue;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+    }
+
+    form button:hover {
+      background: navy;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.6);
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h1>A. Nabila Taskeen</h1>
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <img src="your-photo.jpg" alt="A. Nabila Taskeen">
+    <h2><span>A. Nabila Taskeen</span></h2>
+    <p>BCA - 2nd Year</p>
+    <a href="#about" class="btn">Know More</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I studied at <strong>Government Girls Higher Secondary School, Thimiri</strong>.<br>
+      Currently, I am pursuing <strong>BCA (Bachelor of Computer Applications)</strong> in my <strong>2nd year</strong><br>
+      at <em>Arcot Sri Mahaalakshmi Women's College</em>.<br>
+      I am passionate about learning new technologies and improving my coding skills.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>Python</li>
+      <li>C++</li>
+    </ul>
+  </section>
+
+  <!-- Hobbies Section -->
+  <section id="hobbies">
+    <h2>My Hobbies</h2>
+    <ul>
+      <li>Drawing 🎨</li>
+      <li>Mehandi 🖌️</li>
+      <li>Tennis 🎾</li>
+      <li>Writing ✍️</li>
+    </ul>
+  </section>
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form action="mailto:nabilataskeen2@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p>Email: <a href="mailto:nabilataskeen2@gmail.com">nabilataskeen2@gmail.com</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 A. Nabila Taskeen. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Smooth scroll for nav links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href'))
+          .scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Active link highlight on scroll
+    window.addEventListener("scroll", () => {
+      let sections = document.querySelectorAll("section");
+      let navLinks = document.querySelectorAll("nav ul li a");
+
+      sections.forEach(sec => {
+        let top = window.scrollY;
+        let offset = sec.offsetTop - 100;
+        let height = sec.offsetHeight;
+        let id = sec.getAttribute("id");
+
+        if (top >= offset && top < offset + height) {
+          navLinks.forEach(link => {
+            link.classList.remove("active");
+            if (link.getAttribute("href") === "#" + id) {
+              link.classList.add("active");
+            }
+          });
+        }
+      });
+    });
+
+    // Welcome message
+    document.addEventListener("DOMContentLoaded", () => {
+      alert("Welcome to A. Nabila Taskeen's Portfolio!");
+    });
+  </script>
+</body>
+</html>
